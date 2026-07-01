@@ -1,2 +1,2 @@
 # CorbOS
-Custom version of Ubuntu
+Custom version of Ubuntu built by me, Corbin
